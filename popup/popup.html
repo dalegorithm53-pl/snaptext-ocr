@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SnapText OCR</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-row">
+        <img src="../icons/icon-32.png" alt="SnapText" class="logo">
+        <h1>SnapText OCR</h1>
+        <span class="pro-badge" title="Coming soon">PRO</span>
+      </div>
+      <p class="subtitle">Extract text from any image</p>
+    </header>
+
+    <div class="actions">
+      <button id="btn-area" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="2" width="12" height="12" rx="1" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"/></svg>
+        Select Area
+      </button>
+      <button id="btn-paste" class="btn btn-secondary">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M5 2h6v2H5z M4 4h8v10H4z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+        Paste Image
+      </button>
+    </div>
+
+    <div id="drop-zone" class="drop-zone" style="display:none;">
+      <p>Drop image here or paste (Ctrl+V)</p>
+    </div>
+
+    <div id="result-section" class="result-section" style="display:none;">
+      <div class="result-header">
+        <span>Extracted Text</span>
+        <button id="btn-copy" class="btn-icon" title="Copy to clipboard">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="5" y="5" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M3 11V3h8" stroke="currentColor" stroke-width="1.5"/></svg>
+        </button>
+      </div>
+      <textarea id="result-text" readonly></textarea>
+    </div>
+
+    <div id="progress-section" class="progress-section" style="display:none;">
+      <div class="progress-bar">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+      <p id="progress-text" class="progress-text">Processing...</p>
+    </div>
+
+    <div id="error-section" class="error-section" style="display:none;">
+      <p id="error-text"></p>
+    </div>
+
+    <div class="history-section">
+      <h2>History</h2>
+      <div id="history-list" class="history-list">
+        <p class="empty-state">No extractions yet</p>
+      </div>
+    </div>
+
+    <footer>
+      <span id="scan-count" class="scan-count">0 scans today</span>
+      <button id="btn-theme" class="btn-icon" title="Toggle dark mode">🌙</button>
+    </footer>
+  </div>
+
+  <script src="../lib/browser-polyfill.js"></script>
+  <script src="../lib/tesseract.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

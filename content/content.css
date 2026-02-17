@@ -1,0 +1,44 @@
+#snaptext-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 2147483647;
+  cursor: crosshair;
+  background: rgba(0, 0, 0, 0.15);
+}
+
+#snaptext-selection {
+  position: fixed;
+  border: 2px dashed #2a6f97;
+  background: rgba(42, 111, 151, 0.1);
+  z-index: 2147483647;
+  pointer-events: none;
+}
+
+#snaptext-toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2147483647;
+  background: #1a1a2e;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 14px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+  transition: opacity 0.3s;
+}
+
+#snaptext-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: #2a6f97;
+  z-index: 2147483647;
+  transition: width 0.3s;
+}

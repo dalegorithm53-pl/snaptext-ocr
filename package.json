@@ -1,0 +1,17 @@
+{
+  "name": "snaptext-ocr",
+  "version": "1.0.0",
+  "description": "SnapText OCR - Extract text from any image on screen",
+  "private": true,
+  "scripts": {
+    "build:chrome": "bash build.sh chrome",
+    "build:firefox": "bash build.sh firefox",
+    "build:safari": "bash build.sh safari",
+    "build:all": "bash build.sh all",
+    "dev:firefox": "npm run build:firefox && npx web-ext run --config web-ext-config.js",
+    "lint:firefox": "npm run build:firefox && npx web-ext lint --config web-ext-config.js"
+  },
+  "devDependencies": {
+    "web-ext": "^8.0.0"
+  }
+}

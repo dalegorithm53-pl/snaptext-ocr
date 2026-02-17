@@ -1,0 +1,126 @@
+================================================================================
+CHROME WEB STORE — SNAPTEXT OCR
+Store Description
+================================================================================
+
+── SUMMARY (max 132 chars) ─────────────────────────────────────────────────────
+
+Extract text from any image on screen — right-click, select area, or paste. 100% local. No account. Free.
+
+Character count: 103 ✓
+
+── FULL DESCRIPTION (max 16,384 chars) ─────────────────────────────────────────
+
+SnapText OCR turns any image into selectable, copyable text — instantly, privately, right in your browser.
+
+No accounts. No cloud uploads. No subscriptions required. Every scan runs entirely on your device using Tesseract.js, the same battle-tested OCR engine trusted by developers worldwide.
+
+─────────────────────────────────────────────────────────────────────────────────
+✦ HOW IT WORKS
+─────────────────────────────────────────────────────────────────────────────────
+
+Three ways to grab text from any image:
+
+① Right-click any image → "Extract Text with SnapText"
+   See a photo, screenshot, infographic, or meme with text in it? Right-click it and choose SnapText from the context menu. Done.
+
+② Select Area
+   Click the SnapText icon in your toolbar, then hit "Select Area." Draw a box over any part of your screen — a chart, a PDF embedded in a webpage, a video frame, anything. SnapText captures that exact region and extracts the text.
+
+③ Paste from Clipboard
+   Copied a screenshot? Hit "Paste Image" (or Ctrl+V in the popup) and SnapText will read whatever's on your clipboard.
+
+─────────────────────────────────────────────────────────────────────────────────
+✦ FEATURES
+─────────────────────────────────────────────────────────────────────────────────
+
+◉ Right-Click OCR — Works on any image anywhere on any webpage. Just right-click → extract.
+
+◉ Area Selection Tool — Draw a selection box over any part of the visible page. Perfect for embedded PDFs, charts, code snippets in screenshots, or any image that can't be right-clicked directly.
+
+◉ Clipboard OCR — Paste screenshots or images directly into the popup for instant text extraction.
+
+◉ One-Click Copy — Hit the copy icon next to your results and the extracted text is on your clipboard immediately.
+
+◉ Scan History — Your last 20 extractions are saved locally so you can revisit, re-copy, or compare results without re-scanning.
+
+◉ Dark Mode — Toggle between light and dark themes. SnapText remembers your preference.
+
+◉ Scan Counter — See how many scans you've run today, right in the footer.
+
+◉ Zero Network Requests — SnapText never phones home. Ever. All OCR processing happens in your browser using Tesseract.js WebAssembly — no data leaves your device.
+
+◉ No Account Required — Install and go. No sign-up, no login, no email address.
+
+─────────────────────────────────────────────────────────────────────────────────
+✦ PERFECT FOR
+─────────────────────────────────────────────────────────────────────────────────
+
+• Researchers copying quotes from paper scans or image-based PDFs
+• Developers grabbing error messages from screenshots
+• Students transcribing text from lecture slides or photos
+• Professionals extracting data from charts, infographics, or reports
+• Anyone who's ever needed to type out text they could clearly see on screen
+
+─────────────────────────────────────────────────────────────────────────────────
+✦ PRIVACY FIRST — ALWAYS
+─────────────────────────────────────────────────────────────────────────────────
+
+SnapText was built with a hard rule: your images and text never leave your browser. Period.
+
+• No analytics
+• No tracking pixels
+• No external API calls
+• No cloud storage
+• History stays in Chrome's local storage — on your machine only
+
+See our full privacy policy for details.
+
+─────────────────────────────────────────────────────────────────────────────────
+✦ PRO VERSION — COMING SOON
+─────────────────────────────────────────────────────────────────────────────────
+
+The free version covers everything most users need. A Pro upgrade is in development and will bring:
+
+• Multi-language OCR (Spanish, French, German, Chinese, Japanese, and more)
+• Bulk image processing
+• PDF page scanning
+• Extended history with search
+• Export to TXT / Markdown / CSV
+• Keyboard shortcuts
+
+The free tier will always remain free.
+
+─────────────────────────────────────────────────────────────────────────────────
+✦ PERMISSIONS EXPLAINED
+─────────────────────────────────────────────────────────────────────────────────
+
+SnapText requests only what it needs:
+
+• activeTab — to capture the visible area when you use the area selection tool
+• contextMenus — to add "Extract Text with SnapText" to the right-click menu
+• storage — to save your history and theme preference locally
+• clipboardRead — to read images you paste into the popup
+
+SnapText does NOT request broad host permissions, browsing history, or any permissions beyond this minimal set.
+
+─────────────────────────────────────────────────────────────────────────────────
+
+Extract text. Stay private. SnapText.
+
+================================================================================
+CATEGORY SUGGESTIONS
+================================================================================
+
+Primary:   Productivity
+Secondary: Accessibility / Tools
+
+================================================================================
+KEYWORDS / TAGS
+================================================================================
+
+OCR, image to text, text extraction, screenshot to text, optical character
+recognition, Tesseract, clipboard, screen capture, copy text from image,
+accessibility, productivity, offline OCR, local OCR, no upload
+
+================================================================================
